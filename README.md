@@ -139,6 +139,7 @@ Each unit lent to the High segment carries about 3.4 times the expected loss of 
 
 ## Possible extensions
 
+- Debt classification by DPD bucket, calculate roll rate, vintage analysis.
 - Use the average of available `EXT_SOURCE` scores instead of `EXT_SOURCE_2` alone.
 - Compare 6, 12 and 24-month windows for debt groups.
 - Market risk on stock price data: volatility, historical VaR, maximum drawdown.
