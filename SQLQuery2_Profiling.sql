@@ -141,12 +141,12 @@
 --order by ten_cot, default_rate desc;
 
 ----------check xem nhóm ORGANIZATION_TYPE = 'XNA' có phải chính là nhóm DAYS_EMPLOYED = 365243 (người hưu trí) không?
---select case when ORGANIZATION_TYPE = 'XNA' then 'XNA' else 'Other' end as organization_type,
---	   case when DAYS_EMPLOYED = 365243 then '365243' else 'Other' end as days_employed,
---	   count(*) as so_khach
---from application_train
---group by case when ORGANIZATION_TYPE = 'XNA' then 'XNA' else 'Other' end,
---	     case when DAYS_EMPLOYED = 365243 then '365243' else 'Other' end;
+select case when ORGANIZATION_TYPE = 'XNA' then 'XNA' else 'Other' end as organization_type,
+	   case when DAYS_EMPLOYED = 365243 then '365243' else 'Other' end as days_employed,
+	   count(*) as so_khach
+from application_train
+group by case when ORGANIZATION_TYPE = 'XNA' then 'XNA' else 'Other' end,
+	     case when DAYS_EMPLOYED = 365243 then '365243' else 'Other' end;
 
 ------4. Các cột số chia thành khoảng: rủi ro thay đổi thế nào?
 ----chia khách thành nhóm rồi tính tỷ lệ default từng nhóm:
