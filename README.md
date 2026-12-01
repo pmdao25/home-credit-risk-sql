@@ -1,7 +1,5 @@
 # Home Credit – Credit Risk Analysis in SQL
 
-[Tiếng Việt](README_VI.md)
-
 A personal SQL Server project on the Home Credit Default Risk dataset. It turns raw loan and repayment data into debt groups based on Vietnam's Circular 31/2024/TT-NHNN, validates them against actual defaults, combines them with an external credit score into risk segments, and estimates expected loss.
 
 ## Key results
